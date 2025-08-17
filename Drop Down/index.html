@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Royal Enfield Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="header">
+    <div class="logo">
+    <img src="images/royal-enfield-svg-logo.png" alt="Royal Enfield Logo">
+    </div>
+
+    <div class="location">Vallam</div>
+  </div>
+  
+  <div class="parent-container">
+    <div class="sidebar">
+    <div class="toggle-btn" onclick="toggleSidebar()">☰</div>
+
+  <ul>
+    <li>
+      <a href="#Dashboard">
+      <span class="icon">
+        <img src="images/Dashboard.png" alt="Dashboard">
+      </span>
+      <span class="label">Dashboard</span>
+      </a>
+    </li>
+    <li class="has-dropdown">
+    <div class="dropdown-toggle">
+    <span class="icon">
+      <img src="images/FactRE.png" alt="FactRE Manager">
+    </span>
+    <span class="label">FactRE Manager</span>
+    </div>
+    <ul class="submenu">
+    <li><a href="#engine-line-1">FactRE 1</a></li>
+    <li><a href="#engine-line-2">FactRE 2</a></li>
+    </ul>
+    </li>
+    <!--<li>
+      <a href="#FactREManager">
+      <span class="icon">
+        <img src="images/FactRE.png" alt="FactRE Manager">
+      </span>
+      <span class="label">FactRE Manager</span>
+      </a>
+    </li>-->
+    <li class="has-dropdown">
+    <div class="dropdown-toggle">
+    <span class="icon">
+      <img src="images/DWI.png" alt="DWI">
+    </span>
+    <span class="label">DWI</span>
+    </div>
+    <ul class="submenu">
+    <li><a href="#engine-line-1">DWI 1</a></li>
+    <li><a href="#engine-line-2">DWI 2</a></li>
+    </ul>
+    </li>
+    <!--<li>
+      <a href="#DWI">
+      <span class="icon">
+        <img src="images/DWI.png" alt="DWI">
+      </span>
+      <span class="label">DWI</span>
+      </a>
+    </li>-->
+    <li class="has-dropdown">
+    <div class="dropdown-toggle">
+    <span class="icon">
+      <img src="images/Engine.png" alt="Engine Assembly">
+    </span>
+    <span class="label">Engine Assembly</span>
+    </div>
+    <ul class="submenu">
+    <li><a href="#engine-line-1">Engine 1</a></li>
+    <li><a href="#engine-line-2">Engine 2</a></li>
+    </ul>
+    </li>
+    <!--<li>
+      <a href="#EngineAssembly">
+      <span class="icon">
+        <img src="images/Engine.png" alt="Engine Assembly">
+      </span>
+      <span class="label">Engine Assembly</span>
+      </a>
+    </li>-->
+    <li class="has-dropdown">
+    <div class="dropdown-toggle">
+    <span class="icon">
+      <img src="images/Quality.png" alt="Quality Check Module">
+    </span>
+    <span class="label">Quality Check Module</span>
+    </div>
+    <ul class="submenu">
+    <li><a href="#engine-line-1">QCM 1</a></li>
+    <li><a href="#engine-line-2">QCM 2</a></li>
+    </ul>
+    </li>
+    <!--<li>
+      <a href="#QualityCheckModule">
+      <span class="icon">
+        <img src="images/Quality.png" alt="Quality Check Module">
+      </span>
+      <span class="label">Quality Check Module</span>
+      </a>
+    </li>-->
+    <li class="has-dropdown">
+    <div class="dropdown-toggle">
+    <span class="icon">
+      <img src="images/Paint.png" alt="PaintShop">
+    </span>
+    <span class="label">PaintShop</span>
+    </div>
+    <ul class="submenu">
+    <li><a href="#engine-line-1">PaintShop 1</a></li>
+    <li><a href="#engine-line-2">PaintShop 2</a></li>
+    </ul>
+    </li>
+    <!--<li>
+      <a href="#PaintShop">
+      <span class="icon">
+        <img src="images/Paint.png" alt="PaintShop">
+      </span>
+      <span class="label">PaintShop</span>
+      </a>
+    </li>-->
+    <li class="has-dropdown">
+    <div class="dropdown-toggle">
+    <span class="icon">
+      <img src="images/ipms.png" alt="IPMS">
+    </span>
+    <span class="label">IPMS</span>
+    </div>
+    <ul class="submenu">
+    <li><a href="#engine-line-1">IPMS 1</a></li>
+    <li><a href="#engine-line-2">IPMS 2</a></li>
+    </ul>
+    </li>
+    <!--<li>
+      <a href="#IPMS">
+      <span class="icon">
+        <img src="images/ipms.png" alt="IPMS">
+      </span>
+      <span class="label"> IPMS</span>
+      </a>
+    </li>-->
+    <li class="has-dropdown">
+    <div class="dropdown-toggle">
+    <span class="icon">
+      <img src="images/Wheel.png" alt="Wheel Assembly">
+    </span>
+    <span class="label">Wheel Assembly</span>
+    </div>
+    <ul class="submenu">
+    <li><a href="#engine-line-1">Wheel 1</a></li>
+    <li><a href="#engine-line-2">Wheel 2</a></li>
+    </ul>
+    </li>
+    <!--<li>
+      <a href="#WheelAssembly">
+      <span class="icon">
+        <img src="images/Wheel.png" alt="Wheel Assembly">
+      </span>
+      <span class="label">Wheel Assembly</span>
+      </a>
+    </li>-->
+    <li class="has-dropdown">
+    <div class="dropdown-toggle">
+    <span class="icon">
+      <img src="images/Vehicle.png" alt="Vehicle Assembly">
+    </span>
+    <span class="label">Vehicle Assembly</span>
+    </div>
+    <ul class="submenu">
+    <li><a href="#engine-line-1">Vehicle 1</a></li>
+    <li><a href="#engine-line-2">Vehicle 2</a></li>
+    </ul>
+    </li>
+    <!--<li>
+      <a href="#VehicleAssembly">
+      <span class="icon">
+        <img src="images/Vehicle.png" alt="Vehicle Assembly">
+      </span>
+      <span class="label">Vehicle Assembly</span>
+      </a>
+    </li>-->
+    <li class="has-dropdown">
+    <div class="dropdown-toggle">
+    <span class="icon">
+      <img src="images/Efi.png" alt="EFI">
+    </span>
+    <span class="label">EFI</span>
+    </div>
+    <ul class="submenu">
+    <li><a href="#engine-line-1">EFI 1</a></li>
+    <li><a href="#engine-line-2">EFI 2</a></li>
+    </ul>
+    </li>
+    <!--<li>
+      <a href="#EFI">
+      <span class="icon">
+        <img src="images/Efi.png" alt="EFI">
+      </span>
+      <span class="label">EFI</span>
+      </a>
+    </li>-->
+    <li class="has-dropdown">
+    <div class="dropdown-toggle">
+    <span class="icon">
+      <img src="images/Pretrail.png" alt="PreTrail">
+    </span>
+    <span class="label">Pre Trail</span>
+    </div>
+    <ul class="submenu">
+    <li><a href="#engine-line-1">PreTrail 1</a></li>
+    <li><a href="#engine-line-2">PreTrail 2</a></li>
+    </ul>
+    </li>
+    <!--<li>
+      <a href="#PreTrail">
+      <span class="icon">
+        <img src="images/Pretrail.png" alt="PreTrail">
+      </span>
+      <span class="label">Pre Trail</span>
+      </a>
+    </li>-->
+    <li class="has-dropdown">
+    <div class="dropdown-toggle">
+    <span class="icon">
+      <img src="images/Roadtrail.png" alt="RoadTrail">
+    </span>
+    <span class="label">Road Trail</span>
+    </div>
+    <ul class="submenu">
+    <li><a href="#engine-line-1">RoadTrail 1</a></li>
+    <li><a href="#engine-line-2">RoadTrail 2</a></li>
+    </ul>
+    </li>
+    <!--<li>
+      <a href="#RoadTrail">
+      <span class="icon">
+        <img src="images/Roadtrail.png" alt="Road Trail">
+      </span>
+      <span class="label">Road Trail</span>
+      </a>
+    </li>-->
+    <li class="has-dropdown">
+    <div class="dropdown-toggle">
+    <span class="icon">
+      <img src="images/stencil.png" alt="Stencil">
+    </span>
+    <span class="label">Stencil</span>
+    </div>
+    <ul class="submenu">
+    <li><a href="#engine-line-1">Stencil 1</a></li>
+    <li><a href="#engine-line-2">Stencil 2</a></li>
+    </ul>
+    </li>
+    <!--<li>
+      <a href="#Stencil">
+      <span class="icon">
+      <img src="images/stencil.png" alt="Stencil">
+      </span>
+      <span class="label">Stencil</span>
+      </a>
+    </li>-->
+    <li class="has-dropdown">
+    <div class="dropdown-toggle">
+    <span class="icon">
+      <img src="images/ramp.png" alt="PDI Ramp">
+    </span>
+    <span class="label">PDI Ramp</span>
+    </div>
+    <ul class="submenu">
+    <li><a href="#engine-line-1">PDI 1</a></li>
+    <li><a href="#engine-line-2">PDI 2</a></li>
+    </ul>
+    </li>
+    <!--<li>
+      <a href="#PDIRamp">
+      <span class="icon">
+        <img src="images/ramp.png" alt="PDI Ramp">
+      </span>
+      <span class="label">PDI Ramp</span>
+      </a>
+    </li>-->
+    <li class="has-dropdown">
+    <div class="dropdown-toggle">
+    <span class="icon">
+      <img src="images/mis.png" alt="MIS">
+    </span>
+    <span class="label">MIS</span>
+    </div>
+    <ul class="submenu">
+    <li><a href="#engine-line-1">MIS 1</a></li>
+    <li><a href="#engine-line-2">MIS 2</a></li>
+    </ul>
+    </li>
+    <!--<li>
+      <a href="#MIS">
+      <span class="icon">
+        <img src="images/mis.png" alt="MIS">
+      </span>
+      <span class="label">MIS</span>
+      </a>
+    </li>-->
+    <li class="has-dropdown">
+    <div class="dropdown-toggle">
+    <span class="icon">
+      <img src="images/speed-monitor.png" alt="Speed Monitoring">
+    </span>
+    <span class="label">Speed Monitoring</span>
+    </div>
+    <ul class="submenu">
+    <li><a href="#engine-line-1">Speed 1</a></li>
+    <li><a href="#engine-line-2">Speed 2</a></li>
+    </ul>
+    </li>
+    <!--<li>
+      <a href="#SpeedMonitoring">
+      <span class="icon">
+        <img src="images/speed-monitor.png" alt="Speed Monitoring">
+      </span>
+      <span class="label">Speed Monitoring</span>
+      </a>
+    </li>-->
+
+    <!--
+    <li><a href="#">FactRE Manager</a></li>
+    <li><a href="#">DWI</a></li>
+    <li><a href="#">Engine Assembly</a></li>
+    <li><a href="#">Quality Check Module</a></li>
+    <li><a href="#">PaintShop</a></li>
+    <li><a href="#">IPMS</a></li>
+    <li><a href="#">Wheel Assembly</a></li>
+    <li><a href="#">Vehicle Assembly</a></li>
+    <li><a href="#">EFI</a></li>
+    <li><a href="#">Pre Trail</a></li>
+    <li><a href="#">Road Trail</a></li>
+    <li><a href="#">Stencil</a></li>
+    <li><a href="#">PDI Ramp</a></li>
+    <li><a href="#">MIS</a></li>
+    <li><a href="#">Speed Monitoring</a></li>-->
+  </ul>
+  </div>
+
+  <div class="container" id="Dashboard">
+        <div class="grid">
+          <div class="card">
+            <img src="images/FactRE.png"/>
+            <h3>FactRE Manager</h3>
+            <button class="view-btn">View</button>
+          </div>
+          <div class="card">
+            <img src="images/DWI.png"/>
+            <h3>DWI</h3>
+            <button class="view-btn">View</button>
+          </div>
+          <div class="card">
+            <img src="images/Engine.png"/>
+            <h3>Engine</h3>
+            <button class="view-btn">View</button>
+          </div>
+          <div class="card">
+            <img src="images/Quality.png"/>
+            <h3>Quality Check Module</h3>
+            <button class="view-btn">View</button>
+          </div>
+          <div class="card">
+            <img src="images/Paint.png"/>
+            <h3>Paint Shop</h3>
+            <button class="view-btn">View</button>
+          </div>
+          <div class="card">
+            <img src="images/ipms.png"/>
+            <h3>IPMS</h3>
+            <button class="view-btn">View</button>
+          </div>
+          <div class="card">
+            <img src="images/Wheel.png"/>
+            <h3>Wheel Assembly</h3>
+            <button class="view-btn">View</button>
+          </div>
+          <div class="card">
+            <img src="images/Vehicle.png"/>
+            <h3>Vehicle Assembly</h3>
+            <button class="view-btn">View</button>
+          </div>
+          
+          <div class="card">
+            <img src="images/Efi.png"/>
+            <h3>EFI</h3>
+            <button class="view-btn">View</button>
+          </div>
+          <div class="card">
+            <img src="images/Pretrail.png"/>
+            <h3>Pretrail</h3>
+            <button class="view-btn">View</button>
+          </div>
+          <div class="card">
+            <img src="images/Roadtrail.png">
+            <h3>Road Trail</h3>
+            <button class="view-btn">View</button>
+          </div>
+          <div class="card">
+            <img src="images/stencil.png"/>
+            <h3>Stencil</h3>
+            <button class="view-btn">View</button>
+          </div>
+          <div class="card">
+            <img src="images/ramp.png"/>
+            <h3>PDI Ramp</h3>
+            <button class="view-btn">View</button>
+          </div>
+          <div class="card">
+            <img src="images/mis.png"/>
+            <h3>MIS</h3>
+            <button class="view-btn">View</button>
+          </div>
+          <div class="card">
+            <img src="images/speed-monitor.png"/>
+            <h3>Speed Monitoring</h3>
+            <button class="view-btn">View</button>
+          </div>
+        </div>
+      </div>
+  </div>
+  <!--<script>
+  function toggleSidebar() {
+    document.querySelector('.sidebar').classList.toggle('collapsed');
+  }
+  </script>-->
+  <script>
+  function toggleSidebar() {
+  document.querySelector('.sidebar').classList.toggle('collapsed');
+  }
+
+  // Enable dropdown toggle
+  document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll('.has-dropdown .dropdown-toggle').forEach(toggle => {
+  toggle.addEventListener('click', () => {
+  toggle.parentElement.classList.toggle('active');
+  });
+  });
+  });
+  </script>
+
+
+</body>
+</html>
